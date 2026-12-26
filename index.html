@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAZY Typing Speed Test — WPM and accuracy in your browser</title>
+<meta name="description" content="Test your typing speed and accuracy with short passages. Live WPM, accuracy and level, saved best score in your browser. Built by Rishi Singh (RAZY).">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%231c1917'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>r</text><circle cx='74' cy='30' r='8' fill='%23c8f169'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">RAZY · Browser tool</p>
+  <h1>Typing Speed Test</h1>
+  <p class="lede">Type the passage below exactly as shown. The timer starts on your first keystroke; speed and accuracy update live. Accuracy first — speed follows.</p>
+
+  <section class="card" aria-label="Typing test">
+    <p id="passage" style="font-family:Georgia,serif;font-size:22px;line-height:1.6"></p>
+    <label for="input">Type here</label>
+    <textarea id="input" rows="4" placeholder="Start typing…" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><span>Speed</span><b><span id="wpm">0</span> WPM</b></div>
+      <div class="stat"><span>Accuracy</span><b><span id="accuracy">100</span>%</b></div>
+      <div class="stat"><span>Time</span><b id="time">0:00</b></div>
+      <div class="stat"><span>Level</span><b id="level">Starting</b></div>
+      <div class="stat"><span>Best (this browser)</span><b><span id="best">0</span> WPM</b></div>
+    </div>
+    <p id="result" role="status" style="font-weight:700"></p>
+    <div class="row">
+      <button class="accent" id="next" type="button">New passage</button>
+      <button class="ghost" id="restart" type="button">Restart</button>
+    </div>
+  </section>
+  <footer>Built by Rishi Singh (RAZY) · Plain HTML, CSS and JavaScript · Your best score is saved only in this browser.</footer>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

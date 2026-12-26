@@ -1,0 +1,22 @@
+:root{--paper:#faf6ef;--ink:#1c1917;--accent:#e4572e;--card:#fffdf8;--line:#e7ded0;--muted:#78716c}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:32px 20px 64px}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--accent);font-weight:700}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(32px,6vw,52px);line-height:1.05;margin:8px 0 12px}
+.lede{color:var(--muted);max-width:62ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:20px;box-shadow:0 10px 30px rgba(28,25,23,.06)}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+input,textarea,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;color:inherit}
+input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+button{cursor:pointer;border:0;border-radius:999px;padding:11px 18px;font:inherit;font-weight:700;background:var(--ink);color:#fff}
+button.accent{background:var(--accent)}button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px}
+.stat{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.stat b{display:block;font-size:26px}.stat span{color:var(--muted);font-size:13px}
+footer{color:var(--muted);font-size:14px;margin-top:28px}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);font-size:14px}
+td input{padding:8px}
+@media print{button,.no-print{display:none!important}body{background:#fff}.card{box-shadow:none;border:0}}

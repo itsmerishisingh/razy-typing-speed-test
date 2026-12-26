@@ -1,0 +1,9 @@
+{
+  "name": "razy-typing-speed-test",
+  "version": "1.0.0",
+  "description": "Test typing speed and accuracy in the browser with live WPM and a saved best score.",
+  "type": "module",
+  "scripts": { "test": "node --test", "start": "npx --yes serve ." },
+  "license": "MIT",
+  "author": "Rishi Singh (RAZY)"
+}
